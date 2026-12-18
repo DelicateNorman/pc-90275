@@ -1,0 +1,35 @@
+python3 -IB submission/heat.py
+R 0 0.018 S < 79.46 leaves 6
+R 0.018 0.0205 S < 85.22 leaves 7
+R 0.0205 0.0217 S < 82.34 leaves 5
+R 0.0217 0.25 S < 79.46 leaves 26
+Q(0)>780; 1-8t <= Q(t)/Q(0) <= 1-5t on [0,.041]; s0>36
+P''/Q(0) upper [-8.4043221111995186403093376506777406530 +/- 1.02e-39]
+python3 -IB submission/london.py
+London7 floor table 7499790429 26351747
+R bin 180 205 slope lower [0.0141777284414225204507290673096 +/- 2.29e-32] L7 at excluded j [0.536143847311585255461942801944 +/- 5.11e-31]
+R bin 205 217 slope lower [0.0153594925690740467745295028257 +/- 4.78e-32] L7 at excluded j [0.53555891835982224626585127299 +/- 9.68e-31]
+python3 -IB submission/field.py
+required (millionths) 447954
+180 205 nodes depth empty LP-infeasible upper-bound [207, 16, 7, 9, 88] ceil upper (millionths) 447668
+205 217 nodes depth empty LP-infeasible upper-bound [409, 20, 6, 26, 173] ceil upper (millionths) 447952
+python3 -IB submission/seven.py
+positive root [0.14370077883272 +/- 1.60e-15] delta degrees [4.13102570289 +/- 4.12e-12]
+interior extremal magnitudes then axial ['[0.99977115597 +/- 2.37e-12]', '[12.285852371 +/- 1.73e-10]', '[0.045508255045 +/- 2.83e-13]', '[2.8411723690 +/- 2.59e-11]', '[1.4147427148 +/- 5.83e-12]', '[4.0001000016 +/- 4.71e-11]']
+heat [403.456990465 +/- 1.06e-10]
+G .5 [0.96259 +/- 6.84e-6]
+G 1 [1.33880 +/- 6.00e-6]
+G 2 [1.90584 +/- 8.44e-6]
+G 4 [2.67320 +/- 8.87e-6]
+G 6 [3.17708 +/- 9.27e-6]
+G 8 [3.5349 +/- 3.97e-5]
+G 10 [3.8036 +/- 3.95e-5]
+G 12 [4.01430 +/- 7.26e-6]
+L 7 [0.5141 +/- 2.72e-5]
+L 17 [0.5269 +/- 4.37e-5]
+all eleven scores < 0.93
+python3 -IB audit.py
+180 97 rational maximum 15021219642487883427/33554432000000000000 decimal 0.44766723044180523
+empty infeasibility multiplier and false slopes rejected
+205 199 rational maximum 15030765755581090409/33554432000000000000 decimal 0.4479517267817584
+empty infeasibility multiplier and false slopes rejected
